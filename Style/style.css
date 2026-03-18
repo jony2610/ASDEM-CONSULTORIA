@@ -1,0 +1,1700 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: Philosopher-Bold;
+  src: url(../fonts/Philosopher-Bold.ttf);
+}
+
+@font-face {
+  font-family: Philosopher-Regular;
+  src: url(../fonts/Philosopher-Regular.ttf);
+}
+
+@font-face {
+  font-family: Poppins-Regular;
+  src: url(../fonts/Poppins-Regular.ttf);
+}
+
+body {
+  font-family:Poppins-Regular, Arial, Helvetica, sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.6;
+  background-color: #f5f6f8;
+  color: #222;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+:root {
+  --primary: #ED970B;
+  --dark: #1f1f1f;
+  --light: #ffffff;
+  --gray: #6b6b6b;
+  --container-width: 1200px;
+  --font-primary: Poppins-Regular;
+  --font-secondary: Philosopher-Regular;
+  --font-bold: Philosopher-Bold;
+}
+
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 2rem;
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+
+}
+
+section {
+    padding: 6rem 0;
+    display: flex;
+    flex-direction: column;
+    max-width: 60%;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* Header*/
+
+.header {
+  background: var(--light);
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0px;
+  z-index: 999;
+}
+
+.nav__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.img__logo{
+  min-width: 100px;
+  margin-left: 10px;
+}
+
+.menunav {
+  display: flex;
+  gap: 3rem;
+  font-weight: 500;
+}
+
+.menunav a {
+  position: relative;
+  transition: 0.3s ease;
+  font-size: clamp(1rem, 1.2vw, 2rem);
+}
+
+.menunav a:hover {
+  color: var(--primary);
+}
+
+
+.menunav__a--nowrap{
+  white-space: nowrap;
+}
+
+
+/* Botones */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2.4rem;
+  border-radius: 50px;
+  border: 2px solid var(--primary);
+  font-weight: 600;
+  transition: 0.3s ease;
+  background-color: var(--light);
+}
+
+.button:hover {
+  background: var(--primary);
+  color: var(--light);
+  transform: translateY(-2px);
+}
+
+.button--slider{
+  position: relative;
+  z-index: 99;
+  top: -50px;
+}
+
+
+.buttongo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 222px;
+    margin: auto;
+    border-radius: 50px;
+    border: 2px solid var(--primary);
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.buttongo:hover{
+    background: var(--primary);
+  color: var(--light);
+  transform: translateY(-2px);
+}
+
+.conoce__a--presupuesto{
+
+height: 56px;
+border-radius: 50px;
+background-color: rgba(237, 151, 11, 1);
+font-family: var(--font-primary);
+color: var(--light);
+font-size: 2rem;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 0px 20px;
+}
+
+.buttonpresu:hover {
+  background: #d68409;
+}
+
+.imghero {
+    width: 100%;
+    display: block;
+    clip-path: inset(0 100% 0 0);
+    animation: pintarImagen 2s ease-out forwards;
+    margin-top: 1rem;
+}
+
+@keyframes pintarImagen {
+    to {
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+/*Hero*/
+
+.container {
+  display: flex;
+  flex-direction: column;
+}
+
+.conoceaccesoleer {
+  display: flex;
+  justify-content: center;
+}
+
+.escoger {
+
+  color: orange;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: 6rem;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.hero-content span {
+  color: var(--primary);
+}
+
+.hero-content p {
+  margin-bottom: 3rem;
+  color: var(--gray);
+}
+
+.hero-image {
+    width: 70%;
+    max-width: 400px;
+    overflow: hidden;
+}
+
+.pherocontent {
+  font-size: 17px;
+}
+
+.targetescoger {
+  transition: transform 0.2s ease, border 0.2s ease;
+  border: 2px solid transparent;
+  border-radius: 12px;
+}
+
+.targetescoger.activa {
+  transform: scale(1.15);
+  border: 2px solid orange;
+}
+
+/*Tarjetas*/
+
+.h2porque {
+  margin-top: 30px;
+}
+
+.h2estrategias {
+  margin-top: 30px;
+}
+
+.h2novedades {
+  margin-top: 30px;
+}
+
+.inteligentes {
+  color: orange;
+}
+
+.targets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  justify-content: center;
+  margin-top: 4rem;
+}
+
+.target {
+  flex: 1 1 280px;
+  max-width: 300px;
+  background: var(--light);
+  padding: 3rem 2rem;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.target:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.targetescoger {
+  width: 460px;
+  margin: 0 auto 1.5rem auto;
+}
+
+.target img {
+  width: 60px;
+  margin: 0 auto 1.5rem auto;
+}
+
+.target h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.target p {
+  font-size: 1.4rem;
+  color: var(--gray);
+}
+
+.tarjetacontactel {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+
+/* Estado inicial */
+.targetescoger {
+  opacity: 0;
+  transform: translateX(0);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  will-change: opacity, transform;
+}
+
+/* Entrada desde la izquierda */
+.targetescoger.from-left {
+  transform: translateX(-80px);
+}
+
+/* Entrada desde la derecha */
+.targetescoger.from-right {
+  transform: translateX(80px);
+}
+
+/* Cuando aparece en pantalla */
+.targetescoger.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Slider */
+
+
+
+.divslider {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out;
+}
+
+.divslider.active {
+  opacity: 1;
+  position: relative;
+}
+
+/* Flechas */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 30px;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.arrow.prev {
+  left: 10px;
+}
+
+.arrow.next {
+  right: 10px;
+}
+
+.arrow:hover {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+#blog {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Novedades */
+
+.separadornaranja {
+  width: 100vw;
+}
+
+.novedadesspan {
+  color: orange;
+}
+
+/* Banner Conoce ASDEM */
+
+.conoce--chica{
+  height: 181px;
+  background:linear-gradient(90deg,rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.5) 100%), url(../assets/img/Rectangle90.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    border-radius: 20px;
+
+}
+
+.conoce--chico{
+    height: 181px;
+  background:linear-gradient(90deg,rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.5) 100%), url(../assets/img/conocerchico.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    border-radius: 20px;
+
+}
+
+.conoce__h3{
+  font-family: var(--font-bold);
+  font-size: 3.5rem;
+  color: var(--light);
+  display: flex;
+  align-items: center;
+}
+
+.conoce__buttons{
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.conoce__a--presupuesto{
+
+height: 56px;
+border-radius: 50px;
+background-color: rgba(237, 151, 11, 1);
+font-family: var(--font-primary);
+color: var(--light);
+font-size: 2rem;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 0px 20px;
+}
+
+.conoce__a--leer{
+  width: 150px;
+height: 56px;
+box-shadow: 0 4px 50.1px 0 rgba(0, 0, 0, 0.02);
+border-radius: 50px;
+background-color: rgba(255, 255, 255, 1);
+display: flex;
+gap: 1rem;
+align-items: center;
+justify-content: space-around;
+padding: 0px 10px;
+}
+
+.conoce__a--leer span{
+  border-radius: 50px;
+  background-color: var(--primary);
+  padding: 10px;
+}
+
+
+.slider {
+  position: relative;
+  width: 90%;          /* Ocupa el 90% del espacio disponible */
+  max-width: 800px;    /* No pasará de 800px */
+  height: 400px;
+  margin: 0 auto;      /* Centrado horizontal perfecto */
+  overflow: hidden;
+}
+
+.divslider {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.divslider h4 {
+  margin-bottom: 1.5rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.imgdivslider{
+  width: 65%;
+  margin: auto;
+}
+
+.conocechica img {
+  display: block;
+  width: 94vw;
+  background-color: gray;
+  margin-left: 70px;
+}
+
+.divslider img:hover {
+  transform: scale(1.05);
+}
+
+.spanmensaje {
+  color: orange;
+}
+
+.tarjeta {
+
+  border-radius: 12px;
+  width: 325px;
+  height: auto;
+  padding: 15px;
+}
+
+
+
+.tarjeta img {
+  display: block;
+  margin: 0 auto;
+}
+
+.tarjetacontactel {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.formulario {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6rem 2rem;
+}
+
+.formpadre {
+  width: 100%;
+  max-width: 700px;
+  background: #ffffff;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* ===== GRID ===== */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+/* ===== CAMPOS ===== */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full {
+  grid-column: 1 / -1;
+}
+
+label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1.4rem;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* ===== CHECKBOX ===== */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.checkbox-group input {
+  width: auto;
+}
+
+.form__check{
+  flex-direction: row;
+}
+/* ===== BOTÓN ===== */
+.button-group {
+  text-align: center;
+}
+
+.button-group .button {
+  min-width: 180px;
+}
+
+
+
+.info-lateral {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: 2rem;
+  margin-left: auto;
+  max-width: 115px;
+}
+
+
+.info-item {
+  text-align: center;
+}
+
+
+.info-item img {
+  width: 90px;
+  height: auto;
+  margin-bottom: 0.5rem;
+}
+
+
+.info-item .titulo {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+
+.info-item .dato {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+
+
+.inputdiv {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-group full button-group{
+width: 150px;
+}
+
+/* ayudas */
+
+.aayudas {
+    width: 350px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 15px;
+    gap: 3rem;
+    margin-top: 25px;
+    justify-content: center;
+}
+
+.aayudas a img {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.aayudas a img:hover {
+    transform: scale(1.02); 
+    filter: brightness(90%);
+}
+
+.ayudas__link{
+  text-decoration: underline;
+  padding: 10px 20px;
+  background-color: var(--primary);
+  color: var(--light);
+  border-radius: 12px;
+}
+
+.imgconocenovedades{
+
+    max-width: 70%;
+    height: auto;
+    width: 720px;
+    border: 1px solid black;
+    border-radius: 24px;
+
+}
+
+/* stylos h4 */
+
+.h4gestionsub{
+  color: orange;
+}
+
+/* lies */
+
+.liadaptaciones{
+  list-style: none;
+}
+
+/* Footer */
+
+.footer {
+  background-color: #2b2b2b;
+  color: #ffffff;
+  margin-top: 4rem;
+}
+
+.footer__container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.5rem;
+  padding: 3rem 0;
+}
+
+.footer__logo {
+  width: 180px;
+  margin: 0 auto 1rem auto; 
+  display: block;          
+}
+
+.footer__text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
+
+.footer__social {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.footer__social img {
+  width: 26px;
+  filter: brightness(0) invert(1);
+}
+
+.maps{
+    display: flex;
+  gap: 0.8rem;
+  justify-content: center;
+}
+
+.footer__col h4 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #f5f5f5;
+}
+
+.footer__col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer__col ul li {
+  margin-bottom: 0.6rem;
+}
+
+.footer__col ul li a {
+  color: #cfcfcf;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.footer__col ul li a:hover {
+  color: #f4a21e;
+}
+
+.footer__phone {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+
+.footer__bottom {
+  border-top: 1px solid #444;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+  color: #bdbdbd;
+}
+
+
+.footer__social a img {
+  width: 26px;
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+
+.footer__social a:hover img {
+  transform: translateY(-4px) scale(1.1);
+  filter: brightness(0) saturate(100%) invert(63%) sepia(92%) saturate(1196%) hue-rotate(359deg) brightness(101%) contrast(103%);
+}
+
+.footer__ul li a{
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.footer__icon{
+  width: 40px;
+}
+
+.nav__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: 4rem;
+  font-size: 20px;
+}
+
+.menunav {
+  display: flex;
+  gap: 1.1rem;
+  font-size: 12px;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 30px;
+  height: 3px;
+  background: #000;
+  display: block;
+  transition: 0.3s;
+}
+
+/* ===================================
+   PÁGINA CONOCE ASDEM (SCOPED)
+=================================== */
+
+.main-conoceasdem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.conoceimg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  max-width: 100%;
+}
+
+.imgconoce {
+    max-width: 70%;
+    height: 320px;
+    width: 840px;
+}
+
+.pconoce {
+  width: 85%;
+  font-size: 1.6rem;
+  text-align: left;
+  margin: 3rem auto;
+  color: var(--gray);
+}
+
+.quienes-somos {
+    transform: scale(1.25);
+    filter: blur(12px);
+    opacity: 0;
+    transition: 
+        transform 1.4s ease,
+        filter 1.4s ease,
+        opacity 1.2s ease;
+}
+
+/* Estado final cuando aparece */
+.quienes-somos.visible {
+    transform: scale(1);
+    filter: blur(0);
+    opacity: 1;
+}
+
+.h1spanconoce,
+.spanh1orange {
+  color: var(--primary);
+}
+
+.footer__col{
+  display: flex;
+  flex-direction: column;
+}
+
+.footerbotoncopy{
+  font-size: 14px;
+
+}
+
+/* Informe Situación de suelos */
+
+.pinforme{
+  color: gray;
+  margin: 15px;
+}
+
+.divinforme1{
+  border: 1px solid orange;
+  border-radius: 12px;
+  text-align: center;
+  padding: 15px;
+  width: 80%;
+}
+
+.divinforme2{
+    border: 1px solid orange;
+  border-radius: 12px;
+  text-align: center;
+  padding: 15px;
+  width: 80%;
+}
+
+.divinforme3{
+    border: 1px solid orange;
+  border-radius: 12px;
+  text-align: center;
+  padding: 15px;
+  width: 80%;
+}
+
+.servicios-suelos > div{
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* estado visible */
+.servicios-suelos > div.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* delays */
+.divinforme1.show{
+    transition-delay: 0.2s;
+}
+
+.divinforme2.show{
+    transition-delay: 0.5s;
+}
+
+.divinforme3.show{
+    transition-delay: 0.8s;
+}
+
+/* Gestion de calidad 9001 */
+
+.pgestion{
+  color: gray;
+  margin: 15px;
+}
+
+.divinforme1{
+  border: 1px solid orange;
+  border-radius: 12px;
+  text-align: center;
+  padding: 15px;
+  width: 80%;
+}
+
+.divinforme2{
+    border: 1px solid orange;
+  border-radius: 12px;
+  text-align: center;
+  padding: 15px;
+  width: 80%;
+}
+
+.divinforme3{
+    border: 1px solid orange;
+  border-radius: 12px;
+  text-align: center;
+  padding: 15px;
+  width: 80%;
+}
+
+/* estado inicial (pixelado) */
+.servicios-iso9001 > div{
+  opacity: 1;
+  transform: scale(0.92);
+  transition: opacity 1s ease, filter 1s ease, transform 1s ease;
+}
+
+/* estado visible */
+.servicios-iso9001 > div.show{
+  opacity: 1;
+  filter: blur(0);
+  transform: scale(1);
+}
+
+/* delays para efecto en cascada */
+.servicios-iso9001 .divinforme1.show{
+  transition-delay: 0.1s;
+}
+
+.servicios-iso9001 .divinforme2.show{
+  transition-delay: 0.4s;
+}
+
+.servicios-iso9001 .divinforme3.show{
+  transition-delay: 0.7s;
+}
+
+/* estado visible */
+.servicios-iso9001 > div.show{
+    opacity: 1;
+    filter: blur(0);
+    transform: scale(1);
+}
+
+/* delays para efecto en cascada */
+.servicios-iso9001 .divinforme1.show{
+    transition-delay: 0.1s;
+}
+
+.servicios-iso9001 .divinforme2.show{
+    transition-delay: 0.4s;
+}
+
+.servicios-iso9001 .divinforme3.show{
+    transition-delay: 0.7s;
+}
+
+
+
+
+/* Gestion Medioambiente 14001 */
+
+.servicios-iso14001 > div{
+    opacity: 0;
+    filter: blur(18px);
+    transform: scale(0.92);
+    transition: 
+        opacity 1s ease,
+        filter 1s ease,
+        transform 1s ease;
+}
+
+/* estado visible */
+.servicios-iso14001 > div.show{
+    opacity: 1;
+    filter: blur(0);
+    transform: scale(1);
+}
+
+/* aparición con delay */
+.servicios-iso14001 .divinforme1.show{
+    transition-delay: 0.1s;
+}
+
+.servicios-iso14001 .divinforme2.show{
+    transition-delay: 0.4s;
+}
+
+.servicios-iso14001 .divinforme3.show{
+    transition-delay: 0.7s;
+}
+
+
+
+
+/* Prevención de Riesgos Laborales */
+
+
+/* CONTENEDOR GENERAL */
+.servicios-prl{
+    max-width: 1200px;
+    margin: auto;
+    padding: 60px 20px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* TITULO PRINCIPAL */
+.servicios-prl h2{
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+/* COLOR CORPORATIVO */
+.spanh1orange{
+    color: #f07a13;
+    font-weight: 600;
+}
+
+/* TEXTOS */
+.pinforme{
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+}
+
+/* PRIMER BLOQUE */
+.divinforme1{
+
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+/* BLOQUE PRINCIPAL DE SERVICIOS */
+.divinforme2{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+/* TITULOS DE SERVICIO */
+.divinforme2 h3{
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+/* LISTAS */
+.lista-servicios{
+
+    padding: 20px 25px;
+
+    border-radius: 6px;
+
+}
+
+/* TEXTO DE LISTAS */
+.lista-servicios .pinforme{
+    margin-bottom: 8px;
+}
+
+/* BLOQUE FINAL */
+.divinforme3{
+    margin-top: 50px;
+    padding: 30px;
+
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.servicios-prl{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* centra vertical */
+  align-items: center;       /* centra horizontal */
+  padding: 80px 20px;
+  gap: 60px;
+  text-align: left;
+}
+
+/* limitar ancho para lectura */
+
+.servicios-prl h2,
+.servicios-prl .divinforme1,
+.servicios-prl .divinforme2,
+.servicios-prl .divinforme3{
+  max-width: 900px;
+  width: 100%;
+}
+
+/* estado inicial animación */
+
+.servicios-prl .divinforme1,
+.servicios-prl .divinforme2,
+.servicios-prl .divinforme3{
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.8s ease;
+}
+
+/* estado visible */
+
+.servicios-prl .visible{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* delays para efecto escalonado */
+
+.servicios-prl .divinforme1{
+  transition-delay: 0.2s;
+}
+
+.servicios-prl .divinforme2{
+  transition-delay: 0.4s;
+}
+
+.servicios-prl .divinforme3{
+  transition-delay: 0.6s;
+}
+
+
+
+/* Planes de Igualdad */
+
+.servicios-igualdad div{
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.8s ease;
+}
+
+/* estado visible */
+.servicios-igualdad div.visible{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* delays para efecto escalonado */
+.servicios-igualdad div:nth-child(1){ transition-delay: 0.1s; }
+.servicios-igualdad div:nth-child(2){ transition-delay: 0.3s; }
+.servicios-igualdad div:nth-child(3){ transition-delay: 0.5s; }
+.servicios-igualdad div:nth-child(4){ transition-delay: 0.7s; }
+
+/* estado inicial pixelado */
+.servicios-prl > div{
+opacity:0;
+filter:blur(18px);
+transform:scale(0.92);
+transition:opacity 1s ease, filter 1s ease, transform 1s ease;
+}
+
+/* estado visible */
+.servicios-prl > div.show{
+opacity:1;
+filter:blur(0);
+transform:scale(1);
+}
+
+/* aparición en cascada */
+.servicios-prl .divinforme1.show{
+transition-delay:0.1s;
+}
+
+.servicios-prl .divinforme2.show{
+transition-delay:0.4s;
+}
+
+.servicios-prl .divinforme3.show{
+transition-delay:0.7s;
+}
+
+
+/* Adaptaciones al RGPD */
+
+.servicios-rgpd{
+    max-width:1100px;
+    margin:auto;
+    padding:80px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height:1.7;
+    color:#333;
+}
+
+/* TITULOS */
+
+.servicios-rgpd h2{
+    font-size:2.2rem;
+    margin-bottom:20px;
+}
+
+.servicios-rgpd h3{
+    font-size:1.5rem;
+    margin-top:30px;
+    margin-bottom:15px;
+}
+
+.servicios-rgpd h4{
+    font-size:1.2rem;
+    margin-top:20px;
+}
+
+/* COLOR CORPORATIVO */
+
+.spanh1orange{
+    color:#f07a13;
+    font-weight:600;
+}
+
+/* BLOQUES DE INFORMACION */
+
+.divinforme1{
+    background:white;
+    padding:35px;
+    margin-bottom:30px;
+    border-radius:10px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* TEXTOS */
+
+.pinforme{
+    margin-bottom:15px;
+    font-size:1.05rem;
+}
+
+/* LISTAS */
+
+.lista-servicios{
+    margin:15px 0 20px 20px;
+}
+
+.liadaptaciones{
+    margin-bottom:8px;
+    color: #6b6b6b;
+    font-size: 12px;
+    
+}
+
+/* ===== ANIMACION SCROLL ===== */
+
+.reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all 0.8s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+
+
+/* Gestión de subvenciones*/
+
+.servicios-subvenciones div{
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.8s ease;
+}
+
+.servicios-subvenciones div.visible{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* delays para aparición escalonada */
+
+.servicios-subvenciones div:nth-child(1){
+  transition-delay: 0.1s;
+}
+
+.servicios-subvenciones div:nth-child(2){
+  transition-delay: 0.3s;
+}
+
+.servicios-subvenciones div:nth-child(3){
+  transition-delay: 0.5s;
+}
+
+/* Media Query */
+
+@media(min-width:1440px){
+  .maps {
+    display: flex;
+    gap: 0.8rem;
+    justify-content: center;
+    margin-right: 100px;
+}
+}
+
+@media(min-width:1040px){
+  .footer__logo{
+      margin-right: 30px;
+  }  
+
+}
+
+@media (max-width: 1024px) {
+
+  .imgconoce {
+    max-width: 85%;
+  }
+
+  .pconoce {
+    width: 90%;
+  }
+}
+
+@media (max-width: 992px) {
+
+  /* HERO */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 4rem;
+  }
+
+  .hero-image {
+    margin-top: 2rem;
+  }
+
+  /* TARJETAS */
+  .targets {
+    gap: 2rem;
+  }
+
+  .targetescoger {
+    width: 100%;
+  }
+
+  /* SLIDER */
+  .slider {
+    margin-right: 0;
+    height: auto;
+  }
+
+  .divslider img {
+    height: 250px;
+  }
+
+  /* NOVEDADES */
+  .conocechica img {
+    margin-left: 0;
+  }
+
+  .conocechica h1 {
+    font-size: 2.4rem;
+    display: none;
+  }
+
+  .conocechica h2 {
+    font-size: 2rem;
+    display: none;
+  }
+
+  /* FOOTER */
+  .footer__container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+@media (min-width:769px){
+  
+    .menunav {
+        display: flex;
+        flex-direction: row;
+        gap: 2.1rem;
+        font-size: 18px;
+        justify-content: center;
+        align-items: center;
+    }
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0rem 1.4rem;
+    border-radius: 50px;
+    border: 2px solid var(--primary);
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+  .maps {
+    display: flex;
+    gap: 0.8rem;
+    justify-content: start;
+
+}
+
+.img__logo{
+  width: 145px;
+}
+
+.footer__logo{
+  margin-right: 30px;
+}
+
+}
+
+@media (max-width: 768px) {
+
+
+  /* MENÚ */
+  .hamburger {
+    display:flex;
+  }
+
+  .menunav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  .menunav a{
+    font-size: 4vw;
+  }
+
+  .menunav.active {
+    display: flex;
+  }
+
+  /* HEADER */
+  .nav__header {
+    position: relative;
+    
+    display: flex;
+    flex-direction: row;
+
+  }
+
+    .main-conoceasdem {
+    padding: 4rem 1.5rem;
+  }
+
+  .imgconoce {
+    max-width: 100%;
+  }
+
+  .header__button--mobile{
+    display: none;
+  }
+
+  .pconoce {
+    width: 95%;
+    font-size: 1.5rem;
+  }
+
+  /* HERO */
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+
+  /* TARJETAS */
+  .targets {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  /* BANNER */
+  .conoce--chica{
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+  /* SLIDER */
+  .divslider img {
+    height: 200px;
+  }
+
+  /* FORMULARIO */
+  .formulario {
+    flex-direction: column;
+    padding: 2rem;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-lateral {
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0;
+  }
+
+  /* FOOTER */
+  .footer__container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer__social {
+    justify-content: center;
+  }
+
+.footer__logo {
+        width: 180px;
+        margin-bottom: 1rem;
+    
+    }
+
+}
+
+@media(max-width:426px){
+  .conoce--chica{
+    height: 100%;
+    padding: 10px 0px;
+    width: 90%;
+  }
+ .conoce__buttons{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ }
+}
+
+@media(min-width:426px){
+  .footer__logo{
+        width: 180px;
+    margin-bottom: 1px;
+  
+  }
+}
+
+@media (min-width:425px){
+  .footer__logo {
+        width: 180px;
+        margin-bottom: 1rem;
+
+    }
+}
+
+@media (min-width:375px){
+      .footer__logo{
+        width: 180px;
+        margin-bottom: 1rem;
+
+    }
+}
+
+@media(min-width:320px){
+
+  .footer__logo{
+        width: 180px;
+    margin-bottom: 1px;
+margin-left: 0px;
+  }
+}
+
+
+
+
+
+
